@@ -1,0 +1,16 @@
+[package]
+name = "riftmaths"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "Apache-2.0"
+description = "An exact integer and rational maths engine that explains itself, with an independent checker and units."
+authors = ["RiftForged Development Corp"]
+readme = "README.md"
+repository = "https://github.com/RiftForgedGaming/riftmaths"
+
+[lib]
+name = "riftmaths"
+path = "src/lib.rs"
+
+[dependencies]
